@@ -51,7 +51,7 @@ end
 
 gem "bcrypt", "~> 3.1"
 
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
 
 gem "pundit", "~> 2.5"
 
